@@ -42,3 +42,28 @@ Run the `main.py` script and pass the path to your desired text file as the firs
 
 ```bash
 python main.py path/to/your/book.txt
+```
+
+## 🎓 What I Learned
+
+This project was a foundational exercise in Python development, reinforcing several core programming concepts:
+
+### 1. File Handling (I/O)
+I gained practical experience in reading and handling external files. I learned the proper way to open a file, read all of its contents (using methods like `.read()`), and ensure the file is closed automatically for efficient resource management (often using Python's `with open(...)` structure).
+
+### 2. String and Data Manipulation
+The process of generating statistics required robust text processing skills:
+
+- **Tokenization**: Breaking down a large block of text into individual words (tokens) for counting.  
+- **Normalization**: Converting text to a lowercase standard to ensure accurate, case-insensitive character and word frequency reports.
+
+### 3. Effective Use of Data Structures
+I utilized dictionaries (hash maps) as an efficient tool for tabulating frequencies. By mapping each unique character as a key to its count as a value, I was able to quickly and accurately generate the full character report.
+
+### 4. Modular Programming
+I practiced organizing the logic into separate, reusable functions (e.g., `get_word_count()`, `get_character_counts()`). This introduced me to the concept of functional decomposition, making the code cleaner, more readable, and easier to test.
+
+### 5. Basic Algorithmic Thinking
+I developed the core logic required for basic text analysis, which forms the basis for more complex projects in the fields of Natural Language Processing (NLP).
+
+
